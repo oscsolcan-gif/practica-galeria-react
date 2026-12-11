@@ -4,6 +4,9 @@ Práctica 4.4 de React. Se añaden categorías (naturaleza, ciudad, animales…)
 su descripción, su autor y un enlace a la fuente, de 12 en 12, con sus botones Anterior y Siguiente. La más nueva sale
 arriba y las repetidas se avisan. Al abrir se ven las de «naturaleza».
 
+- Web publicada: <https://practica-galeria-react.vercel.app>
+- Repositorio: <https://github.com/oscsolcan-gif/practica-galeria-react>
+
 El enunciado propone la API de Pexels; esta versión usa la de [Unsplash](https://unsplash.com/documentation), con el visto bueno del profesor.
 
 ## Cómo arrancarla
