@@ -1,0 +1,165 @@
+/* Mobile First: lo de arriba es para el móvil; las @media amplían. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  background: #f4f4f5;
+  color: #18181b;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.cabecera,
+.pie {
+  padding: 1.25rem 1rem;
+  text-align: center;
+  background: #18181b;
+  color: #fafafa;
+}
+
+.pie a {
+  color: #fafafa;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.buscador label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.buscador__fila {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.5rem;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #71717a;
+  background: #fff;
+  color: #18181b;
+}
+
+button {
+  border: 0;
+  background: #1d4ed8;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover:enabled {
+  background: #1e3a8a;
+}
+
+button:disabled {
+  background: #a1a1aa;
+  cursor: not-allowed;
+}
+
+.estado,
+.aviso {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.aviso {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.categoria {
+  margin-top: 1.25rem;
+  font-size: 1.1rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.bloque {
+  margin-top: 1.5rem;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.foto {
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 15%);
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.foto figcaption {
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.foto__descripcion {
+  font-weight: 600;
+}
+
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 600px) {
+  .buscador__fila {
+    flex-direction: row;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .galeria {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
